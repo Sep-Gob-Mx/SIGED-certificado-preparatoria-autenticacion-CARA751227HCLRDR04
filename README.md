@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-CARA751227HCLRDR04
+CARA751227HCLRDR04
